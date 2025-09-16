@@ -1,0 +1,61 @@
+/* 1. Estilo base para los enlaces */
+a {
+  display: inline-block;
+  padding: 10px 15px;
+  color: white;
+  background-color: #3498db;
+  text-decoration: none;
+  font-family: sans-serif;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+/* 2. Estilo al recibir foco */
+a:focus {
+  outline: none;
+  background-color: #2ecc71;
+  border: 2px solid #27ae60;
+}
+
+/* 3. Resaltar el primer y último enlace (esto debe ir después de los estilos alternos para sobrescribir) */
+li:first-child a {
+  background-color: #9b59b6 !important;
+}
+
+li:last-child a {
+  background-color: #e67e22 !important;
+}
+
+/* 4. Efecto al pasar el mouse */
+a:hover::after {
+  content: " 🔗";
+  color: #fff;
+  margin-left: 5px;
+}
+
+/* 5. Estilizar la primera letra */
+a::first-letter {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #f1c40f;
+}
+
+/* 6. Estilos alternados con :nth-child() */
+li:nth-child(odd) a {
+  background-color: #34495e;
+}
+
+li:nth-child(even) a {
+  background-color: #16a085;
+}
+
+/* Desafío 1: ::first-line */
+a::first-line {
+  font-style: italic;
+}
+
+/* Desafío 2: Animación en :hover */
+a:hover {
+  transform: scale(1.05) translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
